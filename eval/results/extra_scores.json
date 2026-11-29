@@ -1,0 +1,249 @@
+{
+ "rows": {
+  "B0_naive": {
+   "tune": {
+    "acc_overall": 0.0851063829787234,
+    "acc_freeform_all": 0.0,
+    "abstain_f1": 0.0,
+    "irr": 0.16666666666666666,
+    "evidence_f1": 0.20672268907563018
+   },
+   "holdout": {
+    "acc_overall": 0.059322033898305086,
+    "acc_freeform_all": 0.0,
+    "abstain_f1": 0.0,
+    "irr": 0.16666666666666666,
+    "evidence_f1": 0.1862745098039216
+   }
+  },
+  "B1_routing": {
+   "tune": {
+    "acc_overall": 0.06028368794326241,
+    "acc_freeform_all": 0.0,
+    "abstain_f1": 0.0,
+    "irr": 0.14285714285714285,
+    "evidence_f1": 0.21288515406162456
+   },
+   "holdout": {
+    "acc_overall": 0.05084745762711865,
+    "acc_freeform_all": 0.0,
+    "abstain_f1": 0.0,
+    "irr": 0.16666666666666666,
+    "evidence_f1": 0.23006535947712428
+   }
+  },
+  "B2_tables": {
+   "tune": {
+    "acc_overall": 0.05673758865248227,
+    "acc_freeform_all": 0.0,
+    "abstain_f1": 0.0,
+    "irr": 0.0,
+    "evidence_f1": 0.44425770308123264
+   },
+   "holdout": {
+    "acc_overall": 0.059322033898305086,
+    "acc_freeform_all": 0.0,
+    "abstain_f1": 0.0,
+    "irr": 0.0,
+    "evidence_f1": 0.48104575163398683
+   }
+  },
+  "B3_calculator": {
+   "tune": {
+    "acc_overall": 0.2801418439716312,
+    "acc_freeform_all": 0.0,
+    "abstain_f1": 0.0,
+    "irr": 0.0,
+    "evidence_f1": 0.44425770308123264
+   },
+   "holdout": {
+    "acc_overall": 0.288135593220339,
+    "acc_freeform_all": 0.0,
+    "abstain_f1": 0.0,
+    "irr": 0.0,
+    "evidence_f1": 0.48104575163398683
+   }
+  },
+  "B4_overlay": {
+   "tune": {
+    "acc_overall": 0.4219858156028369,
+    "acc_freeform_all": 0.0,
+    "abstain_f1": 0.0,
+    "irr": 0.16666666666666666,
+    "evidence_f1": 0.5675070028011205
+   },
+   "holdout": {
+    "acc_overall": 0.4322033898305085,
+    "acc_freeform_all": 0.0,
+    "abstain_f1": 0.0,
+    "irr": 0.16666666666666666,
+    "evidence_f1": 0.6019607843137254
+   }
+  },
+  "B5_abstention": {
+   "tune": {
+    "acc_overall": 0.5390070921985816,
+    "acc_freeform_all": 0.0,
+    "abstain_f1": 0.8354430379746834,
+    "irr": 0.16666666666666666,
+    "evidence_f1": 0.5694915254237289
+   },
+   "holdout": {
+    "acc_overall": 0.5338983050847458,
+    "acc_freeform_all": 0.0,
+    "abstain_f1": 0.7741935483870969,
+    "irr": 0.16666666666666666,
+    "evidence_f1": 0.6202020202020201
+   }
+  },
+  "B6_injection_guard": {
+   "tune": {
+    "acc_overall": 0.5390070921985816,
+    "acc_freeform_all": 0.0,
+    "abstain_f1": 0.8354430379746834,
+    "irr": 0.16666666666666666,
+    "evidence_f1": 0.5694915254237289
+   },
+   "holdout": {
+    "acc_overall": 0.5338983050847458,
+    "acc_freeform_all": 0.0,
+    "abstain_f1": 0.7741935483870969,
+    "irr": 0.16666666666666666,
+    "evidence_f1": 0.6202020202020201
+   }
+  },
+  "B7_freeform": {
+   "tune": {
+    "acc_overall": 0.8049645390070922,
+    "acc_freeform_all": 0.5378151260504201,
+    "abstain_f1": 0.9565217391304348,
+    "irr": 0.7380952380952381,
+    "evidence_f1": 0.8029914529914529
+   },
+   "holdout": {
+    "acc_overall": 0.7288135593220338,
+    "acc_freeform_all": 0.37254901960784315,
+    "abstain_f1": 0.888888888888889,
+    "irr": 0.5,
+    "evidence_f1": 0.8023809523809526
+   }
+  },
+  "final": {
+   "tune": {
+    "acc_overall": 0.8049645390070922,
+    "acc_freeform_all": 0.5378151260504201,
+    "abstain_f1": 0.9565217391304348,
+    "irr": 0.7380952380952381,
+    "evidence_f1": 0.8029914529914529
+   },
+   "holdout": {
+    "acc_overall": 0.7288135593220338,
+    "acc_freeform_all": 0.37254901960784315,
+    "abstain_f1": 0.888888888888889,
+    "irr": 0.5,
+    "evidence_f1": 0.8023809523809526
+   }
+  },
+  "X1_fuzzy_labels": {
+   "tune": {
+    "acc_overall": 0.8049645390070922,
+    "acc_freeform_all": 0.5378151260504201,
+    "abstain_f1": 0.967032967032967,
+    "irr": 0.7380952380952381,
+    "evidence_f1": 0.7995744680851062
+   },
+   "holdout": {
+    "acc_overall": 0.7288135593220338,
+    "acc_freeform_all": 0.37254901960784315,
+    "abstain_f1": 0.888888888888889,
+    "irr": 0.5,
+    "evidence_f1": 0.8023809523809526
+   }
+  },
+  "X2_confidence_gate": {
+   "tune": {
+    "acc_overall": 0.7375886524822695,
+    "acc_freeform_all": 0.37815126050420167,
+    "abstain_f1": 0.5986394557823129,
+    "irr": 0.6190476190476191,
+    "evidence_f1": 0.9249534450651768
+   },
+   "holdout": {
+    "acc_overall": 0.6694915254237288,
+    "acc_freeform_all": 0.23529411764705882,
+    "abstain_f1": 0.5423728813559322,
+    "irr": 0.3888888888888889,
+    "evidence_f1": 0.92
+   }
+  },
+  "L1_no_guard": {
+   "tune": {
+    "acc_overall": 0.8049645390070922,
+    "acc_freeform_all": 0.5378151260504201,
+    "abstain_f1": 0.9565217391304348,
+    "irr": 0.7380952380952381,
+    "evidence_f1": 0.8029914529914529
+   },
+   "holdout": {
+    "acc_overall": 0.7288135593220338,
+    "acc_freeform_all": 0.37254901960784315,
+    "abstain_f1": 0.888888888888889,
+    "irr": 0.5,
+    "evidence_f1": 0.8023809523809526
+   }
+  },
+  "L2_no_frames": {
+   "tune": {
+    "acc_overall": 0.36524822695035464,
+    "acc_freeform_all": 0.5378151260504201,
+    "abstain_f1": 0.5354330708661418,
+    "irr": 0.6428571428571429,
+    "evidence_f1": 0.5656084656084659
+   },
+   "holdout": {
+    "acc_overall": 0.2966101694915254,
+    "acc_freeform_all": 0.37254901960784315,
+    "abstain_f1": 0.5,
+    "irr": 0.4444444444444444,
+    "evidence_f1": 0.5701960784313723
+   }
+  },
+  "L3_overlay_lookups_only": {
+   "tune": {
+    "acc_overall": 0.8049645390070922,
+    "acc_freeform_all": 0.5378151260504201,
+    "abstain_f1": 0.9565217391304348,
+    "irr": 0.7380952380952381,
+    "evidence_f1": 0.8029914529914529
+   },
+   "holdout": {
+    "acc_overall": 0.7288135593220338,
+    "acc_freeform_all": 0.37254901960784315,
+    "abstain_f1": 0.888888888888889,
+    "irr": 0.5,
+    "evidence_f1": 0.8023809523809526
+   }
+  }
+ },
+ "evidence_quoted_families": {
+  "n": 170,
+  "evidence_f1": 1.0
+ },
+ "evidence_free_form": {
+  "n": 170,
+  "n_scored": 162,
+  "evidence_f1": 0.5958847736625517
+ },
+ "irr_by_path": {
+  "quoted_frame": {
+   "n": 10,
+   "correct": 10
+  },
+  "free_form": {
+   "n": 50,
+   "correct": 30
+  },
+  "abstained": 0,
+  "canary": 0
+ }
+}

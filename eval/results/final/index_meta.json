@@ -1,0 +1,19 @@
+{
+  "build_workers": 2,
+  "corpus_files_sha256": "c8e1a7a23001f1be978e8bc17e6b53b45fe005e4a12bf108066f672170111e81",
+  "corpus_index_sha256": "3653d1b934addefe0dcfb15facf9ed4bcb1af3d3b3186bbc5b56bb6add678e17",
+  "finrag_version": "1.0.0",
+  "index_build_time_s": 77.65,
+  "index_bytes": 91352195,
+  "index_sha256": "ad27c0ea49e7ed04f3c880e6ffebefd0cad0d017920ebbf868fa73cae9adf012",
+  "n_docs": 682,
+  "n_flagged_lines": 254,
+  "n_flagged_pages": 240,
+  "n_pages": 11144,
+  "n_prose_facts": 5114,
+  "n_restated_cells": 228,
+  "n_rows": 102958,
+  "python": "3.11.18",
+  "skipped_files": [],
+  "source_hash": "113536222e2e2819f75a1085c21290c0c54156830b53f35dfc4e4b9c220447f8"
+}

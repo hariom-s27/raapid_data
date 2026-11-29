@@ -1,0 +1,17 @@
+[project]
+name = "finrag"
+version = "1.0.0"
+description = "Grounded financial QA over SEC filings: exact row lookup, Python arithmetic, restatement overlay, evidence boxes. CPU only, no LLM."
+requires-python = ">=3.10"
+dependencies = ["pymupdf==1.26.7", "pydantic==2.12.5", "PyYAML==6.0.3"]
+
+[project.optional-dependencies]
+test = ["pytest==8.4.2"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = ["corpus: needs data/corpus and a built index (skipped when absent)"]
+
+[tool.setuptools.packages.find]
+include = ["finrag*"]

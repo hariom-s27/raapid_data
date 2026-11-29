@@ -1,0 +1,49 @@
+{
+ "config": "f84c9ac04d16b788",
+ "variants": {
+  "FY2017 style": {
+   "n": 144,
+   "same": 144,
+   "examples_changed": [],
+   "share_same": 1.0
+  },
+  "curly quotes": {
+   "n": 152,
+   "same": 152,
+   "examples_changed": [],
+   "share_same": 1.0
+  },
+  "quotes removed": {
+   "n": 152,
+   "same": 137,
+   "examples_changed": [
+    {
+     "query_id": "Q_DEV_00020",
+     "original": "256785",
+     "paraphrase": "INSUFFICIENT_EVIDENCE"
+    },
+    {
+     "query_id": "Q_DEV_00051",
+     "original": "-1922",
+     "paraphrase": "INSUFFICIENT_EVIDENCE"
+    },
+    {
+     "query_id": "Q_DEV_00063",
+     "original": "49298",
+     "paraphrase": "INSUFFICIENT_EVIDENCE"
+    },
+    {
+     "query_id": "Q_DEV_00070",
+     "original": "-8.2",
+     "paraphrase": "-11.01"
+    },
+    {
+     "query_id": "Q_DEV_00076",
+     "original": "46005",
+     "paraphrase": "INSUFFICIENT_EVIDENCE"
+    }
+   ],
+   "share_same": 0.9013
+  }
+ }
+}

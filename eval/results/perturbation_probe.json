@@ -1,0 +1,747 @@
+{
+ "summary": {
+  "n": 105,
+  "answered_after_swap": 82,
+  "share_answered_after_swap": 0.781,
+  "median_support_original": 0.6603,
+  "median_support_swapped": 0.169,
+  "config": "f84c9ac04d16b788"
+ },
+ "rows": [
+  {
+   "query_id": "Q_DEV_00002",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.7463,
+   "support_swapped": 0.037
+  },
+  {
+   "query_id": "Q_DEV_00003",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 1.0,
+   "support_swapped": 0.2764
+  },
+  {
+   "query_id": "Q_DEV_00005",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.3888,
+   "support_swapped": 0.2498
+  },
+  {
+   "query_id": "Q_DEV_00007",
+   "answered_original": true,
+   "answered_swapped": false,
+   "support_original": 1.0,
+   "support_swapped": null
+  },
+  {
+   "query_id": "Q_DEV_00013",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.6171,
+   "support_swapped": 0.0
+  },
+  {
+   "query_id": "Q_DEV_00016",
+   "answered_original": true,
+   "answered_swapped": false,
+   "support_original": 0.5878,
+   "support_swapped": null
+  },
+  {
+   "query_id": "Q_DEV_00022",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 1.0,
+   "support_swapped": 0.3
+  },
+  {
+   "query_id": "Q_DEV_00025",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 1.0,
+   "support_swapped": 0.5698
+  },
+  {
+   "query_id": "Q_DEV_00029",
+   "answered_original": true,
+   "answered_swapped": false,
+   "support_original": 0.7344,
+   "support_swapped": null
+  },
+  {
+   "query_id": "Q_DEV_00043",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 1.0,
+   "support_swapped": 0.1799
+  },
+  {
+   "query_id": "Q_DEV_00045",
+   "answered_original": true,
+   "answered_swapped": false,
+   "support_original": 0.4833,
+   "support_swapped": null
+  },
+  {
+   "query_id": "Q_DEV_00047",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.6711,
+   "support_swapped": 0.2414
+  },
+  {
+   "query_id": "Q_DEV_00050",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 1.0,
+   "support_swapped": 0.072
+  },
+  {
+   "query_id": "Q_DEV_00053",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.5,
+   "support_swapped": 0.5263
+  },
+  {
+   "query_id": "Q_DEV_00055",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.3786,
+   "support_swapped": 0.1181
+  },
+  {
+   "query_id": "Q_DEV_00056",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 1.0,
+   "support_swapped": 0.2876
+  },
+  {
+   "query_id": "Q_DEV_00060",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 1.0,
+   "support_swapped": 0.2885
+  },
+  {
+   "query_id": "Q_DEV_00067",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.5,
+   "support_swapped": 0.1016
+  },
+  {
+   "query_id": "Q_DEV_00068",
+   "answered_original": true,
+   "answered_swapped": false,
+   "support_original": 0.0,
+   "support_swapped": null
+  },
+  {
+   "query_id": "Q_DEV_00071",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 1.0,
+   "support_swapped": 0.3
+  },
+  {
+   "query_id": "Q_DEV_00075",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 1.0,
+   "support_swapped": 1.0
+  },
+  {
+   "query_id": "Q_DEV_00080",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.0744,
+   "support_swapped": 0.1439
+  },
+  {
+   "query_id": "Q_DEV_00084",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 1.0,
+   "support_swapped": 0.3
+  },
+  {
+   "query_id": "Q_DEV_00088",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.6772,
+   "support_swapped": 0.31
+  },
+  {
+   "query_id": "Q_DEV_00090",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.3014,
+   "support_swapped": 0.2539
+  },
+  {
+   "query_id": "Q_DEV_00092",
+   "answered_original": true,
+   "answered_swapped": false,
+   "support_original": 1.0,
+   "support_swapped": null
+  },
+  {
+   "query_id": "Q_DEV_00093",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.3534,
+   "support_swapped": 0.2095
+  },
+  {
+   "query_id": "Q_DEV_00099",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.3,
+   "support_swapped": 0.244
+  },
+  {
+   "query_id": "Q_DEV_00109",
+   "answered_original": true,
+   "answered_swapped": false,
+   "support_original": 0.2212,
+   "support_swapped": null
+  },
+  {
+   "query_id": "Q_DEV_00110",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 1.0,
+   "support_swapped": 0.4114
+  },
+  {
+   "query_id": "Q_DEV_00112",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.8949,
+   "support_swapped": 0.1739
+  },
+  {
+   "query_id": "Q_DEV_00113",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.4805,
+   "support_swapped": 0.1373
+  },
+  {
+   "query_id": "Q_DEV_00114",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.1144,
+   "support_swapped": 0.0352
+  },
+  {
+   "query_id": "Q_DEV_00115",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 1.0,
+   "support_swapped": 0.2693
+  },
+  {
+   "query_id": "Q_DEV_00116",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.5042,
+   "support_swapped": 0.1115
+  },
+  {
+   "query_id": "Q_DEV_00117",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.8779,
+   "support_swapped": 0.3
+  },
+  {
+   "query_id": "Q_DEV_00120",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.3276,
+   "support_swapped": 0.1724
+  },
+  {
+   "query_id": "Q_DEV_00125",
+   "answered_original": true,
+   "answered_swapped": false,
+   "support_original": 1.0,
+   "support_swapped": null
+  },
+  {
+   "query_id": "Q_DEV_00128",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 1.0,
+   "support_swapped": 0.0
+  },
+  {
+   "query_id": "Q_DEV_00130",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.4735,
+   "support_swapped": 0.2457
+  },
+  {
+   "query_id": "Q_DEV_00134",
+   "answered_original": false,
+   "answered_swapped": true,
+   "support_original": null,
+   "support_swapped": 0.1142
+  },
+  {
+   "query_id": "Q_DEV_00135",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.4675,
+   "support_swapped": 0.0649
+  },
+  {
+   "query_id": "Q_DEV_00139",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.7153,
+   "support_swapped": 0.0
+  },
+  {
+   "query_id": "Q_DEV_00145",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.7234,
+   "support_swapped": 0.0
+  },
+  {
+   "query_id": "Q_DEV_00150",
+   "answered_original": true,
+   "answered_swapped": false,
+   "support_original": 0.0,
+   "support_swapped": null
+  },
+  {
+   "query_id": "Q_DEV_00156",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 1.0,
+   "support_swapped": 0.4114
+  },
+  {
+   "query_id": "Q_DEV_00157",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.5861,
+   "support_swapped": 0.1299
+  },
+  {
+   "query_id": "Q_DEV_00159",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.6334,
+   "support_swapped": 0.0
+  },
+  {
+   "query_id": "Q_DEV_00165",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.184,
+   "support_swapped": 0.1881
+  },
+  {
+   "query_id": "Q_DEV_00166",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.382,
+   "support_swapped": 0.1044
+  },
+  {
+   "query_id": "Q_DEV_00167",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.2002,
+   "support_swapped": 0.3094
+  },
+  {
+   "query_id": "Q_DEV_00171",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.3376,
+   "support_swapped": 0.0802
+  },
+  {
+   "query_id": "Q_DEV_00177",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.1234,
+   "support_swapped": 0.3
+  },
+  {
+   "query_id": "Q_DEV_00178",
+   "answered_original": true,
+   "answered_swapped": false,
+   "support_original": 0.5708,
+   "support_swapped": null
+  },
+  {
+   "query_id": "Q_DEV_00191",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.6152,
+   "support_swapped": 0.1849
+  },
+  {
+   "query_id": "Q_DEV_00196",
+   "answered_original": true,
+   "answered_swapped": false,
+   "support_original": 1.0,
+   "support_swapped": null
+  },
+  {
+   "query_id": "Q_DEV_00204",
+   "answered_original": true,
+   "answered_swapped": false,
+   "support_original": 0.1051,
+   "support_swapped": null
+  },
+  {
+   "query_id": "Q_DEV_00205",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 1.0,
+   "support_swapped": 0.5
+  },
+  {
+   "query_id": "Q_DEV_00208",
+   "answered_original": true,
+   "answered_swapped": false,
+   "support_original": 1.0,
+   "support_swapped": null
+  },
+  {
+   "query_id": "Q_DEV_00212",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.1982,
+   "support_swapped": 0.0308
+  },
+  {
+   "query_id": "Q_DEV_00216",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.7683,
+   "support_swapped": 0.3854
+  },
+  {
+   "query_id": "Q_DEV_00220",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 1.0,
+   "support_swapped": 0.0836
+  },
+  {
+   "query_id": "Q_DEV_00222",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.7728,
+   "support_swapped": 0.0728
+  },
+  {
+   "query_id": "Q_DEV_00226",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.8134,
+   "support_swapped": 0.5414
+  },
+  {
+   "query_id": "Q_DEV_00227",
+   "answered_original": true,
+   "answered_swapped": false,
+   "support_original": 0.5,
+   "support_swapped": null
+  },
+  {
+   "query_id": "Q_DEV_00228",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.4089,
+   "support_swapped": 0.1342
+  },
+  {
+   "query_id": "Q_DEV_00231",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.4368,
+   "support_swapped": 0.0651
+  },
+  {
+   "query_id": "Q_DEV_00232",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.6222,
+   "support_swapped": 0.0985
+  },
+  {
+   "query_id": "Q_DEV_00235",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 1.0,
+   "support_swapped": 0.1149
+  },
+  {
+   "query_id": "Q_DEV_00240",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.8348,
+   "support_swapped": 0.1617
+  },
+  {
+   "query_id": "Q_DEV_00243",
+   "answered_original": true,
+   "answered_swapped": false,
+   "support_original": 0.2287,
+   "support_swapped": null
+  },
+  {
+   "query_id": "Q_DEV_00256",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.6921,
+   "support_swapped": 0.0616
+  },
+  {
+   "query_id": "Q_DEV_00267",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.1092,
+   "support_swapped": 0.1092
+  },
+  {
+   "query_id": "Q_DEV_00268",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 1.0,
+   "support_swapped": 0.6974
+  },
+  {
+   "query_id": "Q_DEV_00271",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.4469,
+   "support_swapped": 0.0329
+  },
+  {
+   "query_id": "Q_DEV_00273",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.6617,
+   "support_swapped": 0.3383
+  },
+  {
+   "query_id": "Q_DEV_00286",
+   "answered_original": true,
+   "answered_swapped": false,
+   "support_original": 1.0,
+   "support_swapped": null
+  },
+  {
+   "query_id": "Q_DEV_00293",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 1.0,
+   "support_swapped": 0.1225
+  },
+  {
+   "query_id": "Q_DEV_00304",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.0719,
+   "support_swapped": 0.0157
+  },
+  {
+   "query_id": "Q_DEV_00305",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.4959,
+   "support_swapped": 0.0985
+  },
+  {
+   "query_id": "Q_DEV_00308",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.1017,
+   "support_swapped": 0.3
+  },
+  {
+   "query_id": "Q_DEV_00309",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 1.0,
+   "support_swapped": 0.3
+  },
+  {
+   "query_id": "Q_DEV_00312",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.1122,
+   "support_swapped": 0.2533
+  },
+  {
+   "query_id": "Q_DEV_00314",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.653,
+   "support_swapped": 0.0304
+  },
+  {
+   "query_id": "Q_DEV_00315",
+   "answered_original": true,
+   "answered_swapped": false,
+   "support_original": 1.0,
+   "support_swapped": null
+  },
+  {
+   "query_id": "Q_DEV_00322",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 1.0,
+   "support_swapped": 0.5695
+  },
+  {
+   "query_id": "Q_DEV_00325",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.6438,
+   "support_swapped": 0.2877
+  },
+  {
+   "query_id": "Q_DEV_00328",
+   "answered_original": true,
+   "answered_swapped": false,
+   "support_original": 0.6892,
+   "support_swapped": null
+  },
+  {
+   "query_id": "Q_DEV_00337",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.6495,
+   "support_swapped": 0.1594
+  },
+  {
+   "query_id": "Q_DEV_00339",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.8916,
+   "support_swapped": 0.035
+  },
+  {
+   "query_id": "Q_DEV_00341",
+   "answered_original": true,
+   "answered_swapped": false,
+   "support_original": 0.8138,
+   "support_swapped": null
+  },
+  {
+   "query_id": "Q_DEV_00352",
+   "answered_original": true,
+   "answered_swapped": false,
+   "support_original": 0.5,
+   "support_swapped": null
+  },
+  {
+   "query_id": "Q_DEV_00353",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.4398,
+   "support_swapped": 0.3
+  },
+  {
+   "query_id": "Q_DEV_00358",
+   "answered_original": true,
+   "answered_swapped": false,
+   "support_original": 0.6933,
+   "support_swapped": null
+  },
+  {
+   "query_id": "Q_DEV_00359",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.5291,
+   "support_swapped": 0.1642
+  },
+  {
+   "query_id": "Q_DEV_00363",
+   "answered_original": true,
+   "answered_swapped": false,
+   "support_original": 0.5,
+   "support_swapped": null
+  },
+  {
+   "query_id": "Q_DEV_00366",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.2818,
+   "support_swapped": 0.169
+  },
+  {
+   "query_id": "Q_DEV_00368",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.6603,
+   "support_swapped": 0.3
+  },
+  {
+   "query_id": "Q_DEV_00370",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.5646,
+   "support_swapped": 0.2153
+  },
+  {
+   "query_id": "Q_DEV_00383",
+   "answered_original": true,
+   "answered_swapped": false,
+   "support_original": 0.4349,
+   "support_swapped": null
+  },
+  {
+   "query_id": "Q_DEV_00384",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.6763,
+   "support_swapped": 0.1077
+  },
+  {
+   "query_id": "Q_DEV_00386",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.6785,
+   "support_swapped": 0.0278
+  },
+  {
+   "query_id": "Q_DEV_00387",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.8053,
+   "support_swapped": 0.0764
+  },
+  {
+   "query_id": "Q_DEV_00393",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 0.8741,
+   "support_swapped": 0.1259
+  },
+  {
+   "query_id": "Q_DEV_00395",
+   "answered_original": true,
+   "answered_swapped": true,
+   "support_original": 1.0,
+   "support_swapped": 0.0873
+  }
+ ]
+}

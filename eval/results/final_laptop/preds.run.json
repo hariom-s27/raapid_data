@@ -1,0 +1,68 @@
+{
+  "batch": {
+    "batch_wall_s": 6.0216,
+    "cpu_ms_mean": 2.5781,
+    "cpu_s_total": 5.1562,
+    "n": 2000,
+    "n_abstained": 394,
+    "n_errors": 0,
+    "throughput_qps": 332.14,
+    "workers": 8
+  },
+  "config": {
+    "abstain": true,
+    "box_trim": true,
+    "build_workers": 0,
+    "calculator": true,
+    "concurrency": 8,
+    "frames": true,
+    "freeform": true,
+    "fuzzy_labels": 0.0,
+    "injection_guard": true,
+    "overlay": true,
+    "overlay_scope": "all",
+    "routing": "metadata",
+    "support_min_open": 0.4,
+    "support_min_prefixed": 0.0,
+    "tables": true
+  },
+  "config_hash": "172b59e7c3d1dbf7",
+  "cost_method": "CPU only, no model and no API call: $0 compute under the brief",
+  "cost_usd": 0.0,
+  "errors": [],
+  "finrag_version": "1.0.0",
+  "hardware": {
+    "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "cpu_cores": 16,
+    "gpu": null,
+    "os": "Windows-10-10.0.26300-SP0",
+    "python": "3.11.9",
+    "ram_gb": null
+  },
+  "hashseed": "0",
+  "index": {
+    "build_workers": 4,
+    "index_build_time_s": 137.89,
+    "index_sha256": "07d67c596bdbf75f9152fe474eee92414e936581d2fb5fc1d6b6dadda7a253b1",
+    "n_docs": 682,
+    "n_pages": 11144,
+    "n_rows": 102958,
+    "source_hash": "113536222e2e2819f75a1085c21290c0c54156830b53f35dfc4e4b9c220447f8"
+  },
+  "index_load_s": 1.796,
+  "input": "data/test.jsonl",
+  "latency": {
+    "max_latency_s": 1.1847,
+    "mean_latency_s": 0.008315,
+    "n": 2000,
+    "p50_latency_s": 0.000551,
+    "p95_latency_s": 0.007134
+  },
+  "output": "preds.jsonl",
+  "preset": "final",
+  "tokens": {
+    "completion": 0,
+    "prompt": 0
+  },
+  "written_at": "2026-11-29T18:55:05+0530"
+}

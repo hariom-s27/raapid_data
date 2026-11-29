@@ -1,0 +1,23 @@
+# built artefacts (rebuilt by: python -m finrag.cli build-index)
+artifacts/
+logs/
+# predictions written by run_eval.sh at the repo root (the submitted copies live outside the zip)
+/preds.jsonl
+/dev_preds.jsonl
+*.partial
+# the corpus is not shipped in the codebase zip
+/data/
+/sample_submission/
+data/corpus/
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+# secrets (none are needed; kept so one can never be committed by accident)
+.env
+# OS
+.DS_Store
+Thumbs.db

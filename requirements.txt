@@ -1,0 +1,6 @@
+# Runtime dependencies, pinned. Python 3.10 to 3.13.
+pymupdf==1.26.7      # PDF text layer; 1.26.7 has no transitive dependencies (2.x pulls in onnxruntime). See docs/DECISIONS.md D01.
+pydantic==2.12.5     # prediction schema
+PyYAML==6.0.3        # config.yaml
+# Test dependency
+pytest==8.4.2

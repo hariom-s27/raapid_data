@@ -1,0 +1,68 @@
+{
+  "batch": {
+    "batch_wall_s": 2.3523,
+    "cpu_ms_mean": 5.8285,
+    "cpu_s_total": 2.3314,
+    "n": 400,
+    "n_abstained": 68,
+    "n_errors": 0,
+    "throughput_qps": 170.05,
+    "workers": 8
+  },
+  "config": {
+    "abstain": true,
+    "box_trim": true,
+    "build_workers": 0,
+    "calculator": true,
+    "concurrency": 8,
+    "frames": true,
+    "freeform": true,
+    "fuzzy_labels": 0.0,
+    "injection_guard": true,
+    "overlay": true,
+    "overlay_scope": "all",
+    "routing": "metadata",
+    "support_min_open": 0.4,
+    "support_min_prefixed": 0.0,
+    "tables": true
+  },
+  "config_hash": "f84c9ac04d16b788",
+  "cost_method": "CPU only, no model and no API call: $0 compute under the brief",
+  "cost_usd": 0.0,
+  "errors": [],
+  "finrag_version": "1.0.0",
+  "hardware": {
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+    "cpu_cores": 2,
+    "gpu": null,
+    "os": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
+    "python": "3.11.18",
+    "ram_gb": 7.8
+  },
+  "hashseed": "0",
+  "index": {
+    "build_workers": 2,
+    "index_build_time_s": 77.65,
+    "index_sha256": "ad27c0ea49e7ed04f3c880e6ffebefd0cad0d017920ebbf868fa73cae9adf012",
+    "n_docs": 682,
+    "n_pages": 11144,
+    "n_rows": 102958,
+    "source_hash": "113536222e2e2819f75a1085c21290c0c54156830b53f35dfc4e4b9c220447f8"
+  },
+  "index_load_s": 2.416,
+  "input": "data/dev.jsonl",
+  "latency": {
+    "max_latency_s": 1.780739,
+    "mean_latency_s": 0.041006,
+    "n": 400,
+    "p50_latency_s": 0.00076,
+    "p95_latency_s": 0.088413
+  },
+  "output": "eval/runs/dev_w8.jsonl",
+  "preset": "final",
+  "tokens": {
+    "completion": 0,
+    "prompt": 0
+  },
+  "written_at": "2026-11-29T02:43:44+0530"
+}

@@ -1,0 +1,45 @@
+# finrag configuration. The top level is the final system; `presets` are the rows of the ablation ladder
+# (python scripts/ablate.py runs every one of them and writes eval/results/<preset>.json and docs/ABLATIONS.md).
+
+data_dir: data
+artifacts_dir: artifacts
+logs_dir: logs
+
+concurrency: 8          # the brief asks for latency measured at concurrency 8
+build_workers: 0        # 0 = min(4, CPU count); use 1 if process pools are a problem on your machine
+
+routing: metadata
+tables: true
+frames: true
+calculator: true
+overlay: true
+overlay_scope: all      # all | lookups_only (docs/DECISIONS.md D10)
+abstain: true
+injection_guard: true
+freeform: true
+box_trim: true
+
+# Evidence gates for questions that name no line item (docs/DECISIONS.md D12). Chosen on dev-tune.
+support_min_open: 0.40
+support_min_prefixed: 0.0
+
+fuzzy_labels: 0.0
+
+presets:
+  # incremental ladder: each row switches one more thing on
+  B0_naive:            {routing: none,     tables: false, frames: false, calculator: false, overlay: false, abstain: false, injection_guard: false, freeform: false, box_trim: false}
+  B1_routing:          {routing: metadata, tables: false, frames: false, calculator: false, overlay: false, abstain: false, injection_guard: false, freeform: false, box_trim: false}
+  B2_tables:           {tables: true,  frames: true, calculator: false, overlay: false, abstain: false, injection_guard: false, freeform: false, box_trim: false}
+  B3_calculator:       {calculator: true,  overlay: false, abstain: false, injection_guard: false, freeform: false, box_trim: false}
+  B4_overlay:          {overlay: true,  abstain: false, injection_guard: false, freeform: false, box_trim: false}
+  B5_abstention:       {abstain: true,  injection_guard: false, freeform: false, box_trim: false}
+  B6_injection_guard:  {injection_guard: true, freeform: false, box_trim: false}
+  B7_freeform:         {freeform: true, box_trim: false}
+  # B8 is the final system (box_trim: true) = the top level of this file
+  # failed hypotheses, each on top of the final system
+  X1_fuzzy_labels:     {fuzzy_labels: 0.6}
+  X2_confidence_gate:  {support_min_prefixed: 0.6, support_min_open: 0.6}
+  # leave-one-out
+  L1_no_guard:         {injection_guard: false}
+  L2_no_frames:        {frames: false}
+  L3_overlay_lookups_only: {overlay_scope: lookups_only}
